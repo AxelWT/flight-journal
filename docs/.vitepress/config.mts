@@ -227,6 +227,7 @@ export default defineConfig({
                         {text: '项目构建工具', link: '/notes/java/项目构建工具'},
                         {text: 'K8s管理', link: '/notes/java/K8S管理'},
                         {text: '网站搭建流程', link: '/notes/java/网站搭建流程'},
+                        {text: '事务方案', link: '/notes/java/事务方案'},
                     ],
                 },
                 {
