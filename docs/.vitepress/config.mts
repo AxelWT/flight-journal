@@ -266,6 +266,7 @@ export default defineConfig({
                         {text: '腾讯云 COS 私有桶 | CDN 加速', link: '/notes/projects/tencent-cloud-cos-cdn'},
                         {text: 'TradingAgents | LangGraph', link: '/notes/projects/tradingagents'},
                         {text: 'Resume-gpt', link: '/notes/projects/resume-gpt'},
+                        {text: '树莓派 4B | Pi Coding Agent', link: '/notes/projects/raspberry-pi'},
                     ],
                 },
             ],
