@@ -254,6 +254,7 @@ export default defineConfig({
                         {text: 'Git Worktree 指南', link: '/notes/tool/git-worktree-guide'},
                         {text: 'Tmux 指南', link: '/notes/tool/tmux-guide'},
                         {text: '网页颜色自定义油猴脚本', link: '/notes/tool/网页颜色自定义油猴脚本'},
+                        {text: 'SSH 免密登录指南', link: '/notes/tool/ssh-login'},
                     ],
                 },
                 {
