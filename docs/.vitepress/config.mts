@@ -268,6 +268,7 @@ export default defineConfig({
                         {text: 'TradingAgents | LangGraph', link: '/notes/projects/tradingagents'},
                         {text: 'Resume-gpt', link: '/notes/projects/resume-gpt'},
                         {text: '树莓派 4B | Pi Coding Agent', link: '/notes/projects/raspberry-pi'},
+                        {text: '一台树莓派四件作品 | AI 硬件工具箱', link: '/notes/projects/rapsberry-hardware'},
                     ],
                 },
             ],
